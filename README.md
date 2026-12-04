@@ -1,6 +1,6 @@
 # Kitobdor.uz
 
-![AI yordamida yaratilgan](https://img.shields.io/badge/AI_yordamida-yaratilgan-blue)
+![Claude Code bilan yaratilgan](https://img.shields.io/badge/Claude%20Code%20bilan-yaratilgan-d97757) ![Muallif tekşirgan](https://img.shields.io/badge/muallif-tek%C5%9Firgan-2EA44F)
 
 ## English
 
